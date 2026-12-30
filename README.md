@@ -10,3 +10,4 @@ Live site: https://nazim-portfolio-d2q.pages.dev
 |-----|------|---------|---------|
 | 1 | 2026-12-28 | [Two Sum](daily/day-01-two-sum.py) | Hash map lookup, O(n) |
 | 2 | 2026-12-29 | [Contains Duplicate](daily/day-02-contains-duplicate.py) | Hash set lookup, O(n) |
+| 3 | 2026-12-30 | [SQL: Customers Who Never Order](daily/day-03-sql-customers-never-order.py) | SQL LEFT JOIN + IS NULL |
